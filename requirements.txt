@@ -1,0 +1,6 @@
+gradio
+fsspec
+torch
+torchaudio
+transformers
+sentencepiece
